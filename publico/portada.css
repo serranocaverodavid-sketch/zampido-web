@@ -1,0 +1,64 @@
+/* Portada. Lo justo: sin rayas entre cosas, mucho aire y marcos redondeados. --marco es para cajas grandes y --radio para botones. */
+
+/* Barra flotante tipo iOS: cápsula de cristal blanco. Es lo único con cristal de la página. */
+:root { --barra: 3.75rem; }
+.flotante, .flotante nav { background: #ffffffd9; -webkit-backdrop-filter: blur(20px) saturate(1.6); backdrop-filter: blur(20px) saturate(1.6); border: 1px solid #0000001f; border-radius: 999px; }
+.flotante { position: sticky; top: .75rem; z-index: 10; flex-wrap: nowrap; width: min(100% - 2.5rem, 66rem); height: var(--barra); margin: .75rem auto 0; padding: 0 .4rem 0 1.5rem; }
+.flotante nav { flex-wrap: nowrap; gap: .15rem; background: none; border: 0; -webkit-backdrop-filter: none; backdrop-filter: none; }
+.flotante nav a { min-height: 2.85rem; padding: 0 1.05rem; border-radius: 999px; font-weight: 550; font-size: 1rem; transition: background-color .2s, color .2s; } .flotante nav a:hover { text-decoration: none; background: #0000000f; } .flotante nav a[aria-current] { background: #e6e6e6; } .flotante .empezar { color: #fff; min-height: 2.85rem; padding: 0 1.3rem; border-radius: 999px; white-space: nowrap; } .flotante .empezar:hover { color: var(--tinta); background: #fff; }
+main { margin-top: calc(-.75rem - var(--barra)); }
+
+/* Entrada: los dos cuadrados caben enteros en la primera pantalla */
+.entrada { padding: calc(var(--barra) + 3rem) 1.25rem 1.25rem; display: flex; flex-direction: column; gap: 2.2rem; min-height: min(100svh, 66rem); }
+.banda { display: grid; gap: .9rem; justify-items: center; text-align: center; } .banda h1 { font-size: clamp(2.1rem, 4.4vw, 4rem); line-height: 1.05; } .banda p { font-size: 1.2rem; color: var(--gris); }
+.ventajas { display: flex; flex-wrap: wrap; justify-content: center; gap: .3rem 1.8rem; font-weight: 600; } .ventajas li, .incluye li { position: relative; padding-left: 1.6rem; } .ventajas li::before, .incluye li::before { content: ''; position: absolute; left: .25rem; top: .38em; width: .38rem; height: .72rem; border: solid var(--tinta); border-width: 0 2px 2px 0; transform: rotate(42deg); }
+.lados { flex: 1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+.lado { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: .5rem; min-height: 26rem; padding: clamp(1.3rem, 2.6vw, 2.4rem); overflow: hidden; text-decoration: none; background: var(--fondo); color: var(--tinta); border-radius: var(--marco); } .lado:hover { color: var(--tinta); }
+.lado h2 { font-size: clamp(1.6rem, 2.6vw, 2.4rem); } .lado p { font-size: 1.1rem; color: var(--gris); } .lado > * { position: relative; z-index: 1; }
+.lado img { position: absolute; z-index: 0; right: -2%; bottom: -3%; width: 74%; height: 100%; max-width: none; object-fit: contain; object-position: right bottom; }
+.ver { margin-top: auto; min-height: 46px; display: inline-flex; align-items: center; padding: .5rem 1.3rem; font-weight: 600; border: 1px solid; border-radius: var(--radio); }
+.ver { background: var(--tinta); color: #fff; border-color: var(--tinta); } .lado:is(:hover, :focus-visible) .ver { background: #fff; color: var(--tinta); }
+.lado:focus-visible { outline-offset: 3px; }
+
+/* Secciones: título, una frase y poco más */
+.servicio { padding: 8rem 0; }
+.titulo { display: grid; gap: .8rem; justify-items: center; text-align: center; margin-bottom: 4rem; } .servicio h2 { font-size: clamp(2.1rem, 4vw, 3.4rem); line-height: 1.05; } .titulo p { font-size: 1.25rem; color: var(--gris); }
+.pasos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 3rem 2rem; } .pasos h3 { font-size: 1.35rem; margin: 1.6rem 0 .4rem; } .pasos p { font-size: 1.08rem; color: var(--gris); max-width: 22rem; }
+.dibujo { height: 24rem; overflow: hidden; background: var(--fondo); border-radius: var(--marco); display: grid; justify-items: center; align-items: start; padding: 2.4rem 2rem 0; } .dibujo.centro { align-items: center; padding: 2rem; }
+.pantalla { display: block; width: min(100%, 15.5rem); height: auto; border: solid #000; border-width: 6px 6px 0; border-radius: 26px 26px 0 0; }
+.pantalla.ancha { width: 40rem; max-width: none; justify-self: start; border-radius: 20px 20px 0 0; }
+.qr { display: block; width: 13.5rem; max-width: 100%; height: auto; background: #fff; border-radius: var(--marco); }
+.cierre { margin-top: 4rem; display: grid; gap: .7rem; justify-items: center; text-align: center; color: var(--gris); } .cierre .boton, .final .boton { min-width: 17rem; min-height: 54px; font-size: 1.1rem; } .cierre p:last-child a { display: inline-block; padding: .5rem; }
+.probar { margin-top: 4rem; text-align: center; font-size: 1.08rem; font-weight: 600; } .probar a { display: inline-block; padding: .6rem; }
+
+.paneles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; } .paneles figure { margin: 0; } .paneles img { display: block; width: 100%; height: auto; border: 1px solid var(--linea); border-radius: var(--marco); } .paneles figcaption { margin-top: 1.1rem; text-align: center; font-weight: 600; }
+
+/* Prueba en vivo */
+.prueba { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; max-width: 56rem; margin: 0 auto; } .prueba > section { background: var(--fondo); border-radius: var(--marco); padding: clamp(1.3rem, 3vw, 2.2rem); display: grid; gap: .9rem; align-content: start; } .prueba h3 { font-size: 1.35rem; }
+.movil #quedan { min-height: 3.2em; color: var(--gris); } .movil li { display: flex; align-items: center; gap: .8rem; padding: .3rem 0; } .movil li b { margin-left: auto; } .mas { width: 44px; height: 44px; border: 0; border-radius: 50%; background: #fff; color: var(--tinta); font-size: 1.4rem; line-height: 1; cursor: pointer; } .mas:hover:not(:disabled) { background: var(--tinta); color: #fff; } .mas:disabled { color: #767676; background: none; cursor: not-allowed; }
+#comandas { display: grid; gap: .9rem; } .pase .comanda { -webkit-mask: none; mask: none; border-radius: var(--radio); padding: 1rem 1.1rem; } .pase h4 { margin: 0; font-size: 1.3rem; }
+
+.tarifas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; max-width: 56rem; margin: 0 auto; }
+.tarifa { background: var(--fondo); border-radius: var(--marco); padding: clamp(1.6rem, 3vw, 2.6rem); display: grid; gap: .8rem; justify-items: start; } .tarifa h3 { font-size: 1.35rem; } .tarifa p { color: var(--gris); font-size: 1.08rem; } .tarifa strong { color: var(--tinta); font-size: clamp(3rem, 5vw, 4.2rem); font-weight: 600; letter-spacing: -.04em; line-height: 1.1; white-space: nowrap; margin-right: .5rem; } .tarifa .boton { margin-top: .6rem; width: 100%; }
+
+.incluye { display: grid; gap: .65rem; margin-top: 1rem; } .letra { margin: 2rem auto 0; max-width: 40rem; text-align: center; color: var(--gris); }
+.dos-botones { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; margin-top: 2rem; } .final { text-align: center; }
+
+.dudas .ancho-web { max-width: 50rem; } .dudas h2 { text-align: center; margin-bottom: 3rem; }
+details { border-bottom: 1px solid var(--linea); } summary { padding: 1.35rem 0; font-weight: 600; font-size: 1.15rem; border-radius: var(--radio); list-style: none; display: flex; justify-content: space-between; gap: 1.5rem; } summary::-webkit-details-marker { display: none; } summary::after { content: '+'; font-size: 1.5rem; line-height: 1.1; font-weight: 400; } [open] > summary::after { content: '\2212'; } summary:hover { color: var(--gris); } details p { padding: 0 3rem 1.5rem 0; color: var(--gris); font-size: 1.08rem; }
+
+@media (max-width: 60rem) { .flotante nav a:is([href='#pruebalo'], [href='#dudas']) { display: none; } .servicio { padding: 5.5rem 0; } .titulo { margin-bottom: 2.8rem; } .pasos { gap: 2.5rem 1.2rem; } .dibujo { height: 19rem; padding: 1.6rem 1.2rem 0; } .dibujo.centro { padding: 1.2rem; } }
+/* Móvil tumbado */
+@media (max-height: 34rem) and (min-width: 35rem) { :root { --barra: 3.1rem; } .flotante nav a { min-height: 2.75rem; } .entrada { padding-top: calc(var(--barra) + 1.6rem); gap: 1.1rem; } .banda { gap: .3rem; } .banda h1 { font-size: 1.9rem; } .banda p { font-size: 1rem; } .lado { min-height: 13rem; padding: 1.2rem; } .lado p { font-size: 1rem; max-width: 55%; } .lado img { width: 62%; height: 106%; right: -4%; bottom: -8%; } }
+@media (max-width: 44rem) { .pasos, .paneles, .prueba { grid-template-columns: minmax(0, 1fr); } .dibujo { height: 21rem; } .pasos > li { text-align: center; } .pasos p { margin-inline: auto; } }
+/* En el móvil el nombre va arriba y la cápsula, solo con los apartados, se queda fija al bajar */
+@media (max-width: 44rem) {
+  :root { --barra: 3.1rem; } .flotante { display: contents; }
+  .flotante nav { position: sticky; top: .6rem; z-index: 10; height: var(--barra); margin: 0 1rem; padding: 0 .15rem; align-items: center; background: #ffffffd9; border: 1px solid #0000001f; -webkit-backdrop-filter: blur(20px) saturate(1.6); backdrop-filter: blur(20px) saturate(1.6); }
+  .flotante nav a { flex: 1 1 auto; min-height: 2.75rem; padding: 0 .4rem; font-size: clamp(.84rem, 3.9vw, 1rem); } .flotante nav a[href='#pruebalo'], .empezar { display: none; } .flotante nav a[href='#dudas'] { display: grid; }
+  main { margin-top: calc(-1 * var(--barra)); }
+}
+/* Móvil: un cuadrado encima del otro, los dos a la vista */
+@media (max-width: 34rem) { .entrada { padding: calc(var(--barra) + 1.5rem) 1rem 1rem; gap: 1.4rem; } .banda p { font-size: 1.05rem; } .lados { gap: 1rem; } .lados, .tarifas { grid-template-columns: minmax(0, 1fr); } .lado { min-height: 0; padding: 1.2rem; } .lado p { font-size: 1rem; } }
+/* Tableta de pie y móvil: la foto va debajo del texto, para que nunca se pisen. */
+@media (max-width: 62rem) and (min-height: 34.01rem), (max-width: 34rem) { .entrada { min-height: 0; } .lados { flex: none; } .lado { min-height: 0; } .lado h2 { order: 1; } .lado p { order: 2; } .lado .ver { order: 4; margin-top: 0; } .lado img { order: 3; position: static; align-self: center; width: calc(100% + 1.6rem); max-width: 30rem; height: auto; margin: 0 -.8rem; } }

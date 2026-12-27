@@ -1,0 +1,25 @@
+/* La web de venta va en blanco, con el negro para texto y botones. El amarillo queda solo para los pedidos, igual que en el programa. */
+:root { --tinta: #111; --gris: #555; --linea: #d6d6d6; --fondo: #f6f6f6; --verde: #111; --verde-osc: #3d3d3d; --verde-claro: #ececec; --amarillo: #fff; --amarillo-claro: #f3f3f3; --pedido: #ffc81f; --radio: 12px; --marco: 28px; }
+.boton:disabled { background: #e2e2e2; border-color: #e2e2e2; color: #555; }
+.comanda.amarilla { background: var(--pedido); }
+html { scroll-behavior: smooth; }
+body { background: var(--papel); } h1, h2, h3 { font-stretch: 100%; font-weight: 600; letter-spacing: -.03em; }
+.saltar { position: absolute; left: -999px; } .saltar:focus { left: 1rem; top: 1rem; z-index: 20; background: #fff; padding: .75rem 1rem; }
+.ancho-web { max-width: 74rem; margin: 0 auto; padding: 0 1.25rem; }
+.boton.oscuro { background: var(--tinta); border-color: var(--tinta); } .boton.oscuro:hover { background: #fff; color: var(--tinta); border-color: var(--tinta); }
+section[id] { scroll-margin-top: 1rem; }
+
+.cabecera-web { background: #fff;  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0 2rem; padding: .7rem 1.25rem; }
+.cabecera-web a { color: var(--tinta); }
+.marca-web img { height: 1.85rem; width: auto; display: block; } .marca-web { font-weight: 650; font-size: 1.15rem; letter-spacing: -.02em; text-decoration: none; min-height: 44px; display: grid; place-items: center; }
+.cabecera-web nav { display: flex; flex-wrap: wrap; gap: 0 1.3rem; } .cabecera-web nav a { min-height: 44px; display: grid; place-items: center; text-decoration: none; font-weight: 600; } .cabecera-web nav a:hover { text-decoration: underline; }
+
+.pie { background: #fff; color: var(--gris); border-top: 1px solid var(--linea); padding: 2rem 1.25rem; display: flex; flex-wrap: wrap; gap: 1rem 3rem; justify-content: space-between; } .pie a { color: var(--tinta); display: inline-block; padding: .6rem .5rem .6rem 0; margin-right: 1rem; }
+
+.hoja-web { max-width: 38rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; display: grid; gap: 1.5rem; } .hoja-web h1 { font-size: clamp(2rem, 6vw, 2.9rem); line-height: 1.05; } .hoja-web .comanda { background: var(--amarillo-claro); }
+.plazos { background: var(--fondo); border-radius: var(--marco); padding: 1.5rem; display: grid; gap: .8rem; } .plazos div { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: 1rem; } .plazos dt { font-weight: 600; } .plazos dd { margin: 0; color: var(--gris); } .plazos strong { color: var(--tinta); }
+.legal h2 { margin-top: .75rem; } .legal ul { list-style: disc; padding-left: 1.2rem; }
+/* Sin cursor de texto sobre la página (sale con F7 en el navegador). En los campos se ve normal. */
+html { caret-color: transparent; } input, textarea, select { caret-color: auto; }
+/* No se selecciona ni se arrastra nada, por decisión del dueño. Sí los campos y los textos legales, que hay que poder copiar. */
+html { -webkit-user-select: none; user-select: none; } input, textarea, select, .legal { -webkit-user-select: text; user-select: text; } img, a { -webkit-user-drag: none; }
