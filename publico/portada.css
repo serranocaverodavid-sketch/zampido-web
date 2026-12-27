@@ -1,7 +1,7 @@
 /* Portada. Lo justo: sin rayas entre cosas, mucho aire y marcos redondeados. --marco es para cajas grandes y --radio para botones. */
 
 /* Barra flotante tipo iOS: cápsula de cristal blanco. Es lo único con cristal de la página. */
-:root { --barra: 3.75rem; }
+:root { --barra: 4.9rem; } .flotante .marca-web img { height: 3.8rem; }
 .flotante, .flotante nav { background: #ffffffd9; -webkit-backdrop-filter: blur(20px) saturate(1.6); backdrop-filter: blur(20px) saturate(1.6); border: 1px solid #0000001f; border-radius: 999px; }
 .flotante { position: sticky; top: .75rem; z-index: 10; flex-wrap: nowrap; width: min(100% - 2.5rem, 66rem); height: var(--barra); margin: .75rem auto 0; padding: 0 .4rem 0 1.5rem; }
 .flotante nav { flex-wrap: nowrap; gap: .15rem; background: none; border: 0; -webkit-backdrop-filter: none; backdrop-filter: none; }
@@ -52,11 +52,11 @@ details { border-bottom: 1px solid var(--linea); } summary { padding: 1.35rem 0;
 
 @media (max-width: 60rem) { .flotante nav a:is([href='#pruebalo'], [href='#dudas']) { display: none; } .servicio { padding: 5.5rem 0; } .titulo { margin-bottom: 2.8rem; } .pasos { gap: 2.5rem 1.2rem; } .dibujo { height: 19rem; padding: 1.6rem 1.2rem 0; } .dibujo.centro { padding: 1.2rem; } }
 /* Móvil tumbado */
-@media (max-height: 34rem) and (min-width: 35rem) { :root { --barra: 3.1rem; } .flotante nav a { min-height: 2.75rem; } .entrada { padding-top: calc(var(--barra) + 1.6rem); gap: 1.1rem; } .banda { gap: .3rem; } .banda h1 { font-size: 1.9rem; } .banda p { font-size: 1rem; } .lado { min-height: 13rem; padding: 1.2rem; } .lado p { font-size: 1rem; max-width: 55%; } .lado img { width: 62%; height: 106%; right: -4%; bottom: -8%; } }
+@media (max-height: 34rem) and (min-width: 35rem) { :root { --barra: 3.4rem; } .flotante .marca-web img { height: 2.7rem; } .flotante nav a { min-height: 2.75rem; } .entrada { padding-top: calc(var(--barra) + 1.6rem); gap: 1.1rem; } .banda { gap: .3rem; } .banda h1 { font-size: 1.9rem; } .banda p { font-size: 1rem; } .lado { min-height: 13rem; padding: 1.2rem; } .lado h2 { max-width: 58%; } .lado p { font-size: 1rem; max-width: 55%; } .lado img { width: 62%; height: 106%; right: -4%; bottom: -8%; } }
 @media (max-width: 44rem) { .pasos, .paneles, .prueba { grid-template-columns: minmax(0, 1fr); } .dibujo { height: 21rem; } .pasos > li { text-align: center; } .pasos p { margin-inline: auto; } }
 /* En el móvil el nombre va arriba y la cápsula, solo con los apartados, se queda fija al bajar */
 @media (max-width: 44rem) {
-  :root { --barra: 3.1rem; } .flotante { display: contents; }
+  :root { --barra: 3.1rem; } .flotante { display: contents; } .flotante .marca-web { padding: 1rem 0 .85rem; }
   .flotante nav { position: sticky; top: .6rem; z-index: 10; height: var(--barra); margin: 0 1rem; padding: 0 .15rem; align-items: center; background: #ffffffd9; border: 1px solid #0000001f; -webkit-backdrop-filter: blur(20px) saturate(1.6); backdrop-filter: blur(20px) saturate(1.6); }
   .flotante nav a { flex: 1 1 auto; min-height: 2.75rem; padding: 0 .4rem; font-size: clamp(.84rem, 3.9vw, 1rem); } .flotante nav a[href='#pruebalo'], .empezar { display: none; } .flotante nav a[href='#dudas'] { display: grid; }
   main { margin-top: calc(-1 * var(--barra)); }

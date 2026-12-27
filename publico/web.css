@@ -11,7 +11,7 @@ section[id] { scroll-margin-top: 1rem; }
 
 .cabecera-web { background: #fff;  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0 2rem; padding: .7rem 1.25rem; }
 .cabecera-web a { color: var(--tinta); }
-.marca-web img { height: 1.85rem; width: auto; display: block; } .marca-web { font-weight: 650; font-size: 1.15rem; letter-spacing: -.02em; text-decoration: none; min-height: 44px; display: grid; place-items: center; }
+.marca-web img { height: 3.9rem; width: auto; display: block; } .marca-web { font-weight: 650; font-size: 1.15rem; letter-spacing: -.02em; text-decoration: none; min-height: 44px; display: grid; place-items: center; }
 .cabecera-web nav { display: flex; flex-wrap: wrap; gap: 0 1.3rem; } .cabecera-web nav a { min-height: 44px; display: grid; place-items: center; text-decoration: none; font-weight: 600; } .cabecera-web nav a:hover { text-decoration: underline; }
 
 .pie { background: #fff; color: var(--gris); border-top: 1px solid var(--linea); padding: 2rem 1.25rem; display: flex; flex-wrap: wrap; gap: 1rem 3rem; justify-content: space-between; } .pie a { color: var(--tinta); display: inline-block; padding: .6rem .5rem .6rem 0; margin-right: 1rem; }
